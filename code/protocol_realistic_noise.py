@@ -110,7 +110,9 @@ def mirror_ratio(E, phi=PHI):
             wdw = (t > tk - 0.6) & (t < tk + 0.6)
             s += np.sum(np.abs(E[wdw])**2)
         return s
-    return en(2 * np.pi - phi) / (en(phi) + 1e-300)
+    main = en(phi)
+    # A dark main comb proves nothing: undecided, not "no mirror".
+    return en(2 * np.pi - phi) / main if main > 0 else float("nan")
 
 
 def main():

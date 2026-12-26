@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""v2c patch for oneway_kernel_paper_v2b.tex (2026-07-08).
+r"""v2c patch for oneway_kernel_paper_v2b.tex (2026-07-08).
 
 Adds, purely additively:
  (1) TWO paragraphs extending the "Boundary structure of the kernel"

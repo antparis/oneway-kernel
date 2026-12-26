@@ -118,7 +118,8 @@ def mirror_energy_ratio(t, E):
         return tot
     main = energy_at(PHI)
     mirr = energy_at(2 * np.pi - PHI)
-    return mirr / (main + 1e-300)
+    # A dark main comb proves nothing: undecided, not "no mirror".
+    return mirr / main if main > 0 else float("nan")
 
 
 def main():
